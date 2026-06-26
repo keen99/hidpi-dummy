@@ -1,0 +1,8 @@
+# build artifacts
+build/
+# keep the distributable zip (committed separately)
+!dist/HiDPIDummy.zip
+
+# misc
+.DS_Store
+*.log
